@@ -1,0 +1,88 @@
+{
+  "Users": [
+    {
+      "id": "404c",
+      "name": "sony",
+      "email": "asd@gmail.com",
+      "password": "1236",
+      "role": "user"
+    },
+    {
+      "id": "5235",
+      "name": "rahul",
+      "email": "r@gmail.com",
+      "password": "55555",
+      "role": "admin"
+    },
+    {
+      "id": "a602",
+      "name": "camera",
+      "email": "gagan@gmail.com",
+      "password": "894",
+      "role": "user"
+    },
+    {
+      "id": "ea37",
+      "name": "Gourav",
+      "email": "G@gmail.com",
+      "password": "789654",
+      "role": "user"
+    },
+    {
+      "id": "773e",
+      "name": "Gourav",
+      "email": "G@gmail.com",
+      "password": "456",
+      "role": "user"
+    },
+    {
+      "id": "69ad",
+      "name": "pungani",
+      "email": "P@gmail.com",
+      "password": "123",
+      "role": "user"
+    },
+    {
+      "id": "b3e8",
+      "name": "pungani",
+      "email": "P@gmail.com",
+      "password": "584237",
+      "role": "user"
+    },
+    {
+      "id": "fcab",
+      "name": "",
+      "email": "",
+      "password": "",
+      "role": "user"
+    },
+    {
+      "id": "daa9",
+      "name": "",
+      "email": "",
+      "password": "",
+      "role": "user"
+    },
+    {
+      "id": "828a",
+      "name": "",
+      "email": "",
+      "password": "",
+      "role": "user"
+    },
+    {
+      "id": "8468",
+      "name": "",
+      "email": "",
+      "password": "",
+      "role": "user"
+    },
+    {
+      "id": "ca70",
+      "name": "amol",
+      "email": "amol@gmail.com",
+      "password": "456987",
+      "role": "user"
+    }
+  ]
+}
