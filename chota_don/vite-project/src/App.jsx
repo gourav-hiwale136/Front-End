@@ -3,6 +3,7 @@ import React from 'react'
 import Navbar from './Component/Pages/Navbar'
 import Allroutes from './Component/Pages/Allroutes'
 // import myForm from './Component/Practice/myForm'
+
 const App = () => {
   return (
     <div>
